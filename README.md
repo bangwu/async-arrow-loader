@@ -1,3 +1,5 @@
+
+
 ## async-arrow-loader
 
 ```bash
@@ -22,6 +24,8 @@ module: {
   ]
 }
 ```
+
+The loader rewrites matched `async` arrow functions by appending `.bind(this)`.
 
 In the ES6, if you want to use the Arrow function and async and await together, just like this:
 
